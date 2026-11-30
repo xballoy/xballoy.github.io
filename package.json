@@ -17,7 +17,7 @@
   },
   "devDependencies": {
     "@kjanat/actionlint": "1.17.1",
-    "markdownlint-cli": "0.50.0"
+    "markdownlint-cli": "0.50.1"
   },
   "scripts": {
     "build": "pnpm build:mermaid",
@@ -25,5 +25,5 @@
     "lint": "pnpm lint:markdown",
     "lint:markdown": "markdownlint **/*.md --fix --ignore node_modules --ignore vendor --ignore _site"
   },
-  "packageManager": "pnpm@12.20.0"
+  "packageManager": "pnpm@12.23.0"
 }
